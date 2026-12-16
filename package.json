@@ -1,0 +1,21 @@
+{
+  "name": "fsrs-sheets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A menu-driven spaced repetition starter for Google Sheets and Apps Script.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@open-spaced-repetition/srs-kit": "1.0.1",
+    "ts-fsrs": "6.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
